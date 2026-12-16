@@ -1,20 +1,30 @@
-![Atlas Genesis](https://raw.githubusercontent.com/sesantanajr/Atlas-Genesis/main/docs/assets/atlas-genesis.png)
+![Atlas Genesis](https://raw.githubusercontent.com/sesantanajr/Atlas-Genesis/main/docs/assets/atlas-genesis-cover.jpg)
 
-# Atlas Genesis 0.6.0
+# Atlas Genesis 0.8.0
 
-**[Leia em português](https://github.com/sesantanajr/Atlas-Genesis/wiki/Home-pt-BR)** · [User guide](https://github.com/sesantanajr/Atlas-Genesis/wiki/Getting-Started) · [Source code](https://github.com/sesantanajr/Atlas-Genesis) · [Release notes](https://github.com/sesantanajr/Atlas-Genesis/releases/tag/v0.6.0)
+**[Leia em português](https://github.com/sesantanajr/Atlas-Genesis/wiki/Home-pt-BR)** · [User guide](https://github.com/sesantanajr/Atlas-Genesis/wiki/Getting-Started) · [Source code](https://github.com/sesantanajr/Atlas-Genesis) · [Release notes](https://github.com/sesantanajr/Atlas-Genesis/releases/tag/v0.8.0)
 
 Atlas Genesis is a personal symbolic assistant for offline reference, learning from examples and controlled deduction. Your conversations, taught skills and personal notes stay in your local SQLite database. The application runs on CPU with no generative model or API subscription.
 
 ## Get the offline edition
 
-**[Baixar para Windows x64 em português](https://github.com/sesantanajr/Atlas-Genesis/releases/download/v0.6.0/AtlasGenesis-0.6.0-x64-pt-BR.msi) · [Windows x64 in English](https://github.com/sesantanajr/Atlas-Genesis/releases/download/v0.6.0/AtlasGenesis-0.6.0-x64-en-US.msi) · [SHA-256](https://github.com/sesantanajr/Atlas-Genesis/releases/download/v0.6.0/SHA256SUMS.txt)**
+**[Baixar para Windows x64 em português](https://github.com/sesantanajr/Atlas-Genesis/releases/download/v0.8.0/AtlasGenesis-0.8.0-x64-pt-BR.msi) · [Windows x64 in English](https://github.com/sesantanajr/Atlas-Genesis/releases/download/v0.8.0/AtlasGenesis-0.8.0-x64-en-US.msi) · [SHA-256](https://github.com/sesantanajr/Atlas-Genesis/releases/download/v0.8.0/SHA256SUMS.txt)**
 
 The **732 MB** Windows 10/11 installers include the bilingual interface and the same Portuguese reference collection. Allow about **950 MB** for installed files plus working space. The MSI is unsigned. See [Windows installation and upgrades](https://github.com/sesantanajr/Atlas-Genesis/wiki/Windows-App).
 
-![Atlas Genesis conversation](https://raw.githubusercontent.com/sesantanajr/Atlas-Genesis/main/docs/assets/conversa.png)
+![Atlas Genesis 0.8.0 conversation](https://raw.githubusercontent.com/sesantanajr/Atlas-Genesis/main/docs/assets/atlas-080-chat.png)
 
-## What's new in 0.6.0
+## What's new in 0.8.0
+
+Open **Conversation → Goals** to see deadlines, pauses, missed readings and recoveries on a timeline. Compare the time of a reported change with the start of a delay. Atlas keeps competing explanations when examples repeat and lets you inspect the proof of an earlier answer.
+
+### Try it in a temporary database
+
+On Windows, open `%ProgramFiles%\Atlas Genesis\Iniciar-Atlas-Demo.cmd`. From source, run `python -m atlas_lab.monitor_demo --port 0`. Open the address printed in the terminal. The demo uses fictional devices, blocks system actions and starts with web research off. Real fleet monitoring needs an authorised source.
+
+[Monitoring guide](https://github.com/sesantanajr/Atlas-Genesis/wiki/Monitoring-and-Continuity) · [Security](https://github.com/sesantanajr/Atlas-Genesis/blob/main/docs/security.md) · [Results and screenshots](https://github.com/sesantanajr/Atlas-Genesis/blob/main/experiments/continuity-review/REPORT.md) · [Previous release 0.7.4](https://github.com/sesantanajr/Atlas-Genesis/releases/tag/v0.7.4)
+
+### Features carried over from 0.6.0
 
 Ask **“Create a Windows 11 maintenance script for Intune remediation.”** Atlas prepares separate PowerShell detection and remediation drafts for the Windows component store. Review, copy or download each file. With permission the app checks documentation for expected terms. It never executes the drafts.
 
@@ -40,4 +50,4 @@ Try `Create a Python CSV to JSON converter`, `Build an HTML portfolio with a dar
 - [What Atlas can and cannot do](https://github.com/sesantanajr/Atlas-Genesis/wiki/FAQ) · [Glossary](https://github.com/sesantanajr/Atlas-Genesis/wiki/Glossary) · [Roadmap](https://github.com/sesantanajr/Atlas-Genesis/wiki/Roadmap)
 - [Original synthesis benchmarks](https://github.com/sesantanajr/Atlas-Genesis/wiki/Benchmarks-and-Results) · [Research foundations](https://github.com/sesantanajr/Atlas-Genesis/wiki/Research-Foundations) · [Scientific hypotheses](https://github.com/sesantanajr/Atlas-Genesis/wiki/Scientific-Hypotheses)
 
-**Version 0.6.0** is the application you can download. [v5.0 Phase 0](https://github.com/sesantanajr/Atlas-Genesis/wiki/v5-Phase-0) is the name of a research programme. Measurements from the early prototype are preserved in the [research archive](https://github.com/sesantanajr/Atlas-Genesis/blob/main/docs/core-results.md) with their protocols and limitations.
+**Version 0.8.0** is the application you can download. [v5.0 Phase 0](https://github.com/sesantanajr/Atlas-Genesis/wiki/v5-Phase-0) is the name of a research programme. Measurements from the early prototype are preserved in the [research archive](https://github.com/sesantanajr/Atlas-Genesis/blob/main/docs/core-results.md) with their protocols and limitations.
